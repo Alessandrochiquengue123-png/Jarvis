@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://fincash-ao.netlify.app/sitemap.xml
